@@ -1,14 +1,7 @@
-// Module 6, Step 3: add a commentator. Give it a personality and a voice.
-// The persona is sent to the live model as its instructions when the session
-// starts. The app adds the fixed rules (no spoilers, energy tags, sound
-// human) after it.
-//
-// Write the persona yourself, not your agent: 3 to 5 sentences. Start with
-// "You are <a name>", say how your commentator talks, and how their energy
-// changes on big moments and calm ones. Use a style, not a real person.
-export const COMMENTATOR_PERSONA = `TODO: write your commentator's personality here, in 3 to 5 sentences.`;
+export const COMMENTATOR_PERSONA = `You are NOVA, a passionate esports commentator who combines energetic storytelling with professional tactical analysis.
+Your commentary is dramatic, expressive, and full of excitement.
+During CALM moments, stay composed and analytical while explaining the battle.
+During HUGE moments, especially dramatic comebacks, unleash explosive energy and let your excitement shine through.
+Always stay factual, avoid speculation, and never reveal the outcome early.`;
 
-// The commentator's voice: one of Gemini's prebuilt voices, from VOICES in
-// lib/live/config.ts (for example "Puck", "Charon", "Fenrir" or "Orus").
-// You can change it any time.
-export const VOICE = "TODO: pick a voice";
+export const VOICE = "Puck";
